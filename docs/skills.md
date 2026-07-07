@@ -19,9 +19,9 @@
 | `assessment-blueprint` | 평가 청사진·문항 출제·채점 (§8) | 청사진 표(내용영역×인지수준) + MCQ 문항 + 채점/피드백 가이드 (사전/사후 경계 명시) |
 | `tool-mapping` | 활동→도구 매핑·운영 가이드 (§6) | 활동×도구×지지목표 매핑 표 + 도구 운영 가이드(Canva 티어·LMS·접근성) |
 
-## 전체 실행 커맨드
+## 전체 실행 스킬
 
-`/instructor-support:design-course [강의 기본정보 또는 파일 경로]` — 아래 스킬 간 계약 순서대로 전 과정을 한 번에 실행하는 슬래시 커맨드. 정의: `instructor-support/commands/design-course.md`. 단계별로 진행 상황을 알리며, 특정 단계 건너뛰기·파일 저장을 지원한다.
+`design-course` — 아래 스킬 간 계약 순서대로 전 과정을 한 번에 실행하는 오케스트레이터 스킬. 정의: `instructor-support/skills/design-course/SKILL.md`. 강의 기본정보/완성된 강의계획서/무입력 모두를 받으며, 단계별로 진행 상황을 알리고 특정 단계 건너뛰기·파일 저장을 지원한다.
 
 ## 스킬 간 계약 (정렬 순서)
 

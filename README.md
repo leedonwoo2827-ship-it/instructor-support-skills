@@ -13,17 +13,19 @@
 
 ## 스킬 (7개)
 
+**전체 실행** — `design-course`(전 과정 일괄 실행 오케스트레이터)
+
 **핵심** — `syllabus-design`(강의계획서) · `lecture-script`(차시 원고) · `slide-outline`(PPT 개요) · `alignment-check`(정렬 점검)
 
 **확장** — `rubric-design`(루브릭) · `assessment-blueprint`(평가 청사진·문항) · `tool-mapping`(도구 매핑)
 
 ## 한 번에 전체 실행
 
-```
-/instructor-support:design-course samples/course-info-sample.md
-```
+`design-course` 스킬을 호출하면 전체 파이프라인이 순서대로 실행됩니다:
+강의계획서 → 정렬 점검 → 평가 설계 → 차시 원고/PPT → 도구 매핑 → 최종 점검.
 
-강의계획서 → 정렬 점검 → 평가 설계 → 차시 원고/PPT → 도구 매핑 → 최종 점검까지 전체 파이프라인을 순서대로 실행합니다. (인자 없이 `/instructor-support:design-course` 만 입력하면 강의 기본정보를 되물어봅니다.)
+- 강의 기본정보를 주거나, 완성된 강의계획서(파일 첨부)를 주거나, 아무것도 없이 호출하면 강의 정보를 되물어봅니다.
+- 예: "이 강의계획서로 전체 설계해줘" + `syllabus-sample.md` 첨부
 
 ## 개별 사용
 
