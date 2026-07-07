@@ -17,7 +17,15 @@
 
 **확장** — `rubric-design`(루브릭) · `assessment-blueprint`(평가 청사진·문항) · `tool-mapping`(도구 매핑)
 
-## 빠른 사용
+## 한 번에 전체 실행
+
+```
+/instructor-support:design-course samples/course-info-sample.md
+```
+
+강의계획서 → 정렬 점검 → 평가 설계 → 차시 원고/PPT → 도구 매핑 → 최종 점검까지 전체 파이프라인을 순서대로 실행합니다. (인자 없이 `/instructor-support:design-course` 만 입력하면 강의 기본정보를 되물어봅니다.)
+
+## 개별 사용
 
 ```
 강의 기본정보 → syllabus-design → alignment-check → lecture-script / slide-outline
